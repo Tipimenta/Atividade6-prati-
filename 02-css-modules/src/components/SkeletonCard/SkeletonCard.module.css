@@ -1,0 +1,43 @@
+@keyframes pulse {
+  50% { opacity: 0.5; }
+}
+
+.skeletonCard {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.skeleton {
+  background-color: var(--color-skeleton);
+  border-radius: var(--radius);
+  animation: pulse 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.image {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+}
+
+.body {
+  padding: calc(var(--spacing-unit) * 2);
+}
+
+.line {
+  height: 1.2em;
+  margin-bottom: var(--spacing-unit);
+}
+
+.lineMd {
+  width: 70%;
+}
+
+.lineSm {
+  width: 40%;
+}
+
+.button {
+  height: 42px;
+  margin-top: calc(var(--spacing-unit) * 3);
+}

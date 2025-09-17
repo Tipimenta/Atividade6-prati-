@@ -1,0 +1,50 @@
+export const products = [
+  {
+    id: 1,
+    title: 'Monitor Gaming Series 1ms Full Hd Tela Led Curva 27 100hz Cor Preto',
+    price: 1399.90,
+    rating: 4.8,
+    tag: 'Novo',
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_2X_723901-MLA80686402653_112024-F.webp',
+  },
+  {
+    id: 2,
+    title: 'Cadeira Gamer Ergonômica com Apoio Lombar e de Pescoço Ajustável',
+    price: 989.00,
+    rating: 4.6,
+    tag: 'Promo',
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_710878-MLA89721633505_082025-O.webp',
+  },
+  {
+    id: 3,
+    title: 'Teclado Mecânico RGB Switch Red, Padrão ABNT2 com Iluminação Customizável',
+    price: 349.99,
+    rating: 4.9,
+    tag: null,
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_988492-MLA91979946625_092025-O.webp',
+  },
+  {
+    id: 4,
+    title: 'Mouse Gamer Sem Fio, 16000 DPI, 8 Botões Programáveis e Bateria de Longa Duração',
+    price: 499.50,
+    rating: 4.7,
+    tag: 'Novo',
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_886393-MLU78635332308_092024-O.webp',
+  },
+  {
+    id: 5,
+    title: 'Headset Gamer 7.1 Surround Sound com Microfone com Cancelador de Ruído',
+    price: 599.00,
+    rating: 4.5,
+    tag: null,
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_798774-CBT50496712269_062022-O.webp',
+  },
+  {
+    id: 6,
+    title: 'SSD NVMe M.2 1TB, Velocidade de Leitura 3500MB/s e Escrita 3000MB/s',
+    price: 750.00,
+    rating: 5.0,
+    tag: 'Promo',
+    imageUrl: 'https://http2.mlstatic.com/D_NQ_NP_743004-MLA78562777219_082024-O.webp',
+  }
+];

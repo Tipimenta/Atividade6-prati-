@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #f8f9fa;
+    --color-surface: #ffffff;
+    --color-text-primary: #212529;
+    --color-text-secondary: #6c757d;
+    --color-border: #dee2e6;
+    --color-primary: #0d6efd;
+    --color-primary-hover: #0b5ed7;
+    --color-primary-text: #ffffff;
+    --color-tag-new-bg: #198754;
+    --color-tag-promo-bg: #dc3545;
+    --color-tag-text: #ffffff;
+    --color-rating: #ffc107;
+    --color-skeleton: #e0e0e0;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --radius: 6px;
+    --transition-duration: 200ms;
+  }
+  .dark {
+    --color-bg: #121212;
+    --color-surface: #1e1e1e;
+    --color-text-primary: #e0e0e0;
+    --color-text-secondary: #adb5bd;
+    --color-border: #343a40;
+    --color-primary: #3b82f6;
+    --color-primary-hover: #2563eb;
+    --color-tag-new-bg: #22c55e;
+    --color-tag-promo-bg: #ef4444;
+    --color-skeleton: #333;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.2);
+  }
+ body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  padding-top: 70px;
+  transition-property: color, background-color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+}
